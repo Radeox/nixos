@@ -5,6 +5,9 @@
       # Enable network manager
       enable = true;
 
+      # Disable Wi-Fi powersave to avoid rtw89 LPS firmware crashes
+      wifi.powersave = false;
+
       # Add OpenVPN plugin to NetworkManager
       plugins = [
         pkgs.networkmanager-openvpn

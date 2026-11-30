@@ -566,7 +566,7 @@
         "nixpkgs": "nixpkgs_4"
       },
       "locked": {
-        "lastModified": 1796024549,
+        "lastModified": 1795898257,
         "narHash": "sha256-xB7fDB8kNS/yyfOXj7y6UXhH9leFb5X+F36G3oZDx0s=",
         "path": "/home/radeox/Sources/Pixel/pixel-access-nix",
         "type": "path"
