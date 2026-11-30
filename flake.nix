@@ -72,7 +72,6 @@
   outputs =
     inputs@{
       nixpkgs,
-      antigravity-nix,
       chaotic,
       home-manager,
       lanzaboote,
