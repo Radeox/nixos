@@ -10,13 +10,10 @@ let
   appsJson = lib.importJSON "${inputs.nix-craftapps}/apps.json";
   names = builtins.attrNames appsJson;
   enabledApps = [
-    "deckcraft"
     "filmcraft"
-    "gridcraft"
     "pdfcraft"
     "photocraft"
     "vectorcraft"
-    "wordcraft"
   ];
   desktopId = app: "${appsJson.${app}.desktopId}.desktop";
 

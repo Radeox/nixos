@@ -45,6 +45,7 @@
     nodejs_24
     nwg-look
     obsidian
+    onlyoffice-desktopeditors
     opentofu
     openvpn
     pciutils
