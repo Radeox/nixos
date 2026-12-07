@@ -120,8 +120,9 @@
 
         # Color picker
         "Mod+Shift+C".action.spawn = [
-          "hyprpicker"
-          "-a"
+          "sh"
+          "-c"
+          ''hex=$(niri msg pick-color | awk '/^Hex:/ {print $2}') && [ -n "$hex" ] && printf '%s' "$hex" | wl-copy''
         ];
 
         # Focus movement

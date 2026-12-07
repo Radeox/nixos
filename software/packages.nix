@@ -30,7 +30,6 @@
     grc
     home-manager
     htop
-    hyprpicker
     imagemagick
     isort
     kicad
