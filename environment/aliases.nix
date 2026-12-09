@@ -22,6 +22,7 @@
     sl = "ls";
     sudo = "sudo ";
     a = "antigravity-ide . && exit";
+    kill-ag = "pkill -9 -f antigravity-ide && pkill -9 -f antigravity";
 
     # Replacement Aliases
     cat = "bat -p";
