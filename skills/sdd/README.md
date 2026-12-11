@@ -61,13 +61,16 @@ Why is this feature needed? What problem does it solve?
 ## 2. Requirements & Behavior (What)
 
 ### 2.1 Functional Requirements
+
 - **REQ-1**: Authenticate valid user credentials and issue a signed JWT.
 - **REQ-2**: Reject invalid credentials with HTTP 401.
 
 ### 2.2 Data Models, Schemas & Contracts
+
 Explicit inputs, outputs, types, payloads, database schema changes, or API contracts.
 
 ### 2.3 Edge Cases & Error Handling
+
 Explicit failure modes, boundary values, invalid inputs, timeouts, and error responses.
 
 ## 3. Non-Goals & Boundaries (What NOT to do)
@@ -89,44 +92,22 @@ Explicit boundaries, out-of-scope details, and architectural constraints.
 
 ---
 
-## Installation & Setup
-
-### Method 1: Project-level (Recommended for teams)
-
-Copy or symlink this directory into your project's `.agents/plugins/`:
-
-```bash
-mkdir -p /path/to/your/project/.agents/plugins
-ln -s /path/to/sdd-skill /path/to/your/project/.agents/plugins/sdd
-```
-
-### Method 2: Global Antigravity Plugin
-
-Install into your global Antigravity plugins directory:
-
-```bash
-mkdir -p ~/.gemini/config/plugins
-ln -s /path/to/sdd-skill ~/.gemini/config/plugins/sdd
-```
-
----
-
 ## Helper Utility (`sdd_helper.py`)
 
 A zero-dependency Python script is provided at `skills/sdd/scripts/sdd_helper.py`:
 
-| Command | Description |
-| :--- | :--- |
-| `python3 skills/sdd/scripts/sdd_helper.py list` | Lists all specs grouped by status (`approved`, `draft`, `completed`, `superseded`, `rejected`), readiness (`[READY]` / `[BLOCKED]`), and next ID |
-| `python3 skills/sdd/scripts/sdd_helper.py new --title "My Feature" [--depends-on SPEC-001] [--supersedes SPEC-001] [--refs docs/...] [--verify-clean]` | Scaffolds a new spec file in `specs/SPEC-XXX-<slug>.md` from `resources/spec-template.md` |
-| `python3 skills/sdd/scripts/sdd_helper.py approve --id SPEC-XXX` | Marks a draft spec as `approved` (freezing its body for implementation) |
-| `python3 skills/sdd/scripts/sdd_helper.py check-deps --id SPEC-XXX` | Verifies spec is `approved` and all `depends_on` specs are `completed` |
-| `python3 skills/sdd/scripts/sdd_helper.py verify-clean` | Verifies that git working directory has no uncommitted changes before creating spec or starting coding |
-| `python3 skills/sdd/scripts/sdd_helper.py freeze-tests --dir tests --spec SPEC-XXX [--commit]` | Creates/updates cryptographic checksum snapshot of `tests/` and the `SPEC-XXX` file, and optionally commits `tests/` to git |
-| `python3 skills/sdd/scripts/sdd_helper.py check-tests --dir tests` | Verifies that no frozen test file or locked spec file was modified, deleted, or added during coding |
-| `python3 skills/sdd/scripts/sdd_helper.py coverage-init --pct 80.0 [--scope backend]` | (Optional) Initializes `.sdd_coverage_baseline.json` to enable Coverage Ratcheting per scope |
-| `python3 skills/sdd/scripts/sdd_helper.py coverage-check --pct 82.5 [--scope backend]` | Verifies coverage did not drop below baseline and raises the baseline when coverage improves |
-| `python3 skills/sdd/scripts/sdd_helper.py close --id SPEC-XXX --tests tests/test_foo.py [--coverage 82.5]` | Verifies spec integrity (and coverage ratchet if enabled), sets `status: completed`, records completion date, and removes the test checkpoint |
+| Command                                                                                                                                                | Description                                                                                                                                      |
+| :----------------------------------------------------------------------------------------------------------------------------------------------------- | :----------------------------------------------------------------------------------------------------------------------------------------------- |
+| `python3 skills/sdd/scripts/sdd_helper.py list`                                                                                                        | Lists all specs grouped by status (`approved`, `draft`, `completed`, `superseded`, `rejected`), readiness (`[READY]` / `[BLOCKED]`), and next ID |
+| `python3 skills/sdd/scripts/sdd_helper.py new --title "My Feature" [--depends-on SPEC-001] [--supersedes SPEC-001] [--refs docs/...] [--verify-clean]` | Scaffolds a new spec file in `specs/SPEC-XXX-<slug>.md` from `resources/spec-template.md`                                                        |
+| `python3 skills/sdd/scripts/sdd_helper.py approve --id SPEC-XXX`                                                                                       | Marks a draft spec as `approved` (freezing its body for implementation)                                                                          |
+| `python3 skills/sdd/scripts/sdd_helper.py check-deps --id SPEC-XXX`                                                                                    | Verifies spec is `approved` and all `depends_on` specs are `completed`                                                                           |
+| `python3 skills/sdd/scripts/sdd_helper.py verify-clean`                                                                                                | Verifies that git working directory has no uncommitted changes before creating spec or starting coding                                           |
+| `python3 skills/sdd/scripts/sdd_helper.py freeze-tests --dir tests --spec SPEC-XXX [--commit]`                                                         | Creates/updates cryptographic checksum snapshot of `tests/` and the `SPEC-XXX` file, and optionally commits `tests/` to git                      |
+| `python3 skills/sdd/scripts/sdd_helper.py check-tests --dir tests`                                                                                     | Verifies that no frozen test file or locked spec file was modified, deleted, or added during coding                                              |
+| `python3 skills/sdd/scripts/sdd_helper.py coverage-init --pct 80.0 [--scope backend]`                                                                  | (Optional) Initializes `.sdd_coverage_baseline.json` to enable Coverage Ratcheting per scope                                                     |
+| `python3 skills/sdd/scripts/sdd_helper.py coverage-check --pct 82.5 [--scope backend]`                                                                 | Verifies coverage did not drop below baseline and raises the baseline when coverage improves                                                     |
+| `python3 skills/sdd/scripts/sdd_helper.py close --id SPEC-XXX --tests tests/test_foo.py [--coverage 82.5]`                                             | Verifies spec integrity (and coverage ratchet if enabled), sets `status: completed`, records completion date, and removes the test checkpoint    |
 
 ---
 
@@ -177,9 +158,3 @@ sequenceDiagram
         Agent->>User: Spec completed and committed!
     end
 ```
-
----
-
-## License
-
-MIT
