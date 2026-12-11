@@ -4,6 +4,7 @@
     ./ghostty.nix
     ./git.nix
     ./herdr.nix
+    ../skills
     ./neovim.nix
     ./niri.nix
     ./noctalia.nix
