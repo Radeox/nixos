@@ -13,7 +13,6 @@
     duf
     dust
     ente-auth
-    fastfetch
     fd
     ffmpeg
     file-roller
@@ -50,7 +49,6 @@
     pciutils
     php85
     popsicle
-    postman
     python314
     rar
     remmina
