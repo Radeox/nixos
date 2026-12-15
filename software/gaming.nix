@@ -15,7 +15,7 @@ let
 
   # 2. Create the wrapped launch script for Steam
   startSteamSession = pkgs.writeShellScriptBin "start-steam-session" ''
-    set -xeuo pipefail
+    set -uo pipefail
 
     # Start the key listener
     ${pkgs.sxhkd}/bin/sxhkd -c ${steamSxhkdrc} &
@@ -79,7 +79,7 @@ in
         [Desktop Entry]
         Name=Steam
         Comment=Steam Big Picture
-        Exec=systemd-cat --identifier=steam-gamescope ${pkgs.gamescope}/bin/gamescope --fullscreen --steam --backend drm --mangoapp -- ${startSteamSession}/bin/start-steam-session
+        Exec=systemd-cat --identifier=steam-gamescope ${pkgs.gamescope}/bin/gamescope --fullscreen --steam --backend drm -r 75 --mangoapp --force-composition -- ${startSteamSession}/bin/start-steam-session
         Type=Application
         EOF
       '';
