@@ -7,7 +7,7 @@
     ./login.nix
     ./mongo.nix
     ./netbird.nix
-    ./niri.nix
+    ./umbriel.nix
     ./packages.nix
     ./services.nix
     ./virt.nix

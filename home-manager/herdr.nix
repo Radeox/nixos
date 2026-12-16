@@ -2,7 +2,6 @@
 let
   jsonFormat = pkgs.formats.json { };
   ctrlW = builtins.fromJSON ''"\u0017"'';
-  esc = builtins.fromJSON ''"\u001b"'';
 in
 {
   home.packages = with pkgs; [
@@ -59,10 +58,10 @@ in
         "alt-j" = "pane.go:down";
         "alt-k" = "pane.go:up";
         "alt-l" = "pane.go:right";
-        "alt-left" = "pane.go:left";
-        "alt-down" = "pane.go:down";
-        "alt-up" = "pane.go:up";
-        "alt-right" = "pane.go:right";
+        "ctrl-left" = "pane.go:left";
+        "ctrl-down" = "pane.go:down";
+        "ctrl-up" = "pane.go:up";
+        "ctrl-right" = "pane.go:right";
         "alt-shift-h" = "pane.swap:left";
         "alt-shift-j" = "pane.swap:down";
         "alt-shift-k" = "pane.swap:up";
@@ -110,8 +109,6 @@ in
       };
       terminal = {
         "ctrl-backspace" = "send:${ctrlW}";
-        "ctrl-left" = "send:${esc}b";
-        "ctrl-right" = "send:${esc}f";
         "ctrl-shift-c" = "terminal.copy";
         "ctrl-shift-v" = "terminal.paste";
         "ctrl-shift-f" = "terminal.search";

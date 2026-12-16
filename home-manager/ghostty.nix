@@ -21,6 +21,14 @@
 
       # Disable clipboard paste protection
       clipboard-paste-protection = false;
+
+      # Move between split panes with Ctrl + arrow keys
+      keybind = [
+        "ctrl+arrow_left=goto_split:left"
+        "ctrl+arrow_right=goto_split:right"
+        "ctrl+arrow_up=goto_split:up"
+        "ctrl+arrow_down=goto_split:down"
+      ];
     };
   };
 }

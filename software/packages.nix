@@ -5,7 +5,6 @@
     ansible
     awscli2
     bleachbit
-    brightnessctl
     cargo
     cmake
     deluge

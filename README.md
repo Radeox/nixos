@@ -1,6 +1,6 @@
 # NixOS Configuration
 
-A modular, flake-based NixOS configuration powering desktop and laptop machines with the [Niri](https://github.com/epireyn/niri-flake) scrollable tiling Wayland compositor, managed via Home Manager and themed system-wide using Stylix.
+A modular, flake-based NixOS configuration powering desktop and laptop machines with the [Umbriel](https://github.com/noctalia-dev/umbriel) Wayland compositor, managed via Home Manager and themed system-wide using Stylix.
 
 ---
 
@@ -34,7 +34,7 @@ The configuration targets two x86_64 hosts configured in [`flake.nix`](file:///e
 ├── software/             # System-level software & desktop services
 │   ├── default.nix       # Software module aggregator
 │   ├── login.nix         # Noctalia greeter managed via greetd, polkit
-│   ├── niri.nix          # Niri system enablement and XDG desktop portals
+│   ├── umbriel.nix       # Umbriel system enablement, XWayland, and XDG desktop portals
 │   ├── services.nix      # D-Bus, upower, thermald, power-profiles-daemon, fwupd, Avahi, CUPS
 │   ├── gaming.nix        # Steam session wrapper, sxhkd audio bindings, Gamemode
 │   ├── virt.nix          # Docker, OCI containers, QuickEMU, SPICE USB redirection
@@ -50,7 +50,7 @@ The configuration targets two x86_64 hosts configured in [`flake.nix`](file:///e
 │   └── extra.nix         # Timezone (Europe/Rome) and Italian locale settings
 └── home-manager/         # User dotfiles and environment management (user: radeox)
     ├── default.nix       # Home Manager aggregator and user state
-    ├── niri.nix          # Niri compositor keybindings, layout, window rules, monitors
+    ├── umbriel.nix       # Umbriel compositor keybindings, layout, window rules, monitors
     ├── noctalia.nix      # Noctalia shell and status bar configuration
     ├── ghostty.nix       # Ghostty terminal emulator settings
     ├── shell.nix         # Fish shell configuration, plugins (done, fzf-fish, grc)
@@ -59,6 +59,5 @@ The configuration targets two x86_64 hosts configured in [`flake.nix`](file:///e
     ├── theme.nix         # Stylix dark theme (gruvbox-material-dark-medium) and typography
     ├── programs.nix      # User desktop packages (Zen Browser, bat, Antigravity)
     ├── herdr.nix         # Herdr configuration (gruvbox theme, system toast notifications)
-    ├── xdg.nix           # Default MIME associations and XDG user directories
-    └── xwayland.nix      # Xwayland-satellite systemd user service for X11 compatibility
+    └── xdg.nix           # Default MIME associations and XDG user directories
 ```

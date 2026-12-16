@@ -29,10 +29,9 @@
       inputs.nixpkgs.follows = "nixpkgs";
     };
 
-    # Niri Flake
-    niri = {
-      url = "github:epireyn/niri-flake";
-      inputs.nixpkgs.follows = "nixpkgs";
+    # Umbriel
+    umbriel = {
+      url = "github:noctalia-dev/umbriel";
     };
 
     # Zen Browser
@@ -76,7 +75,7 @@
       home-manager,
       lanzaboote,
       monique,
-      niri,
+      umbriel,
       nix-flatpak,
       nixos-hardware,
       stylix,
@@ -106,6 +105,9 @@
             # Monique
             monique.nixosModules.default
 
+            # Umbriel
+            umbriel.nixosModules.default
+
             # Chaotic Nyx
             chaotic.nixosModules.default
 
@@ -118,7 +120,7 @@
               home-manager.extraSpecialArgs = { inherit inputs; };
               home-manager.users.radeox = {
                 imports = [
-                  niri.homeModules.niri
+                  umbriel.homeModules.default
                   stylix.homeModules.stylix
                   zen-browser.homeModules.beta
                   ./home-manager
@@ -155,6 +157,9 @@
             # Monique
             monique.nixosModules.default
 
+            # Umbriel
+            umbriel.nixosModules.default
+
             # Chaotic Nyx
             chaotic.nixosModules.default
 
@@ -167,7 +172,7 @@
               home-manager.extraSpecialArgs = { inherit inputs; };
               home-manager.users.radeox = {
                 imports = [
-                  niri.homeModules.niri
+                  umbriel.homeModules.default
                   stylix.homeModules.stylix
                   zen-browser.homeModules.beta
                   ./home-manager

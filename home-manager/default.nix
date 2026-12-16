@@ -6,13 +6,12 @@
     ./git.nix
     ./herdr.nix
     ./neovim.nix
-    ./niri.nix
+    ./umbriel.nix
     ./noctalia.nix
     ./programs.nix
     ./shell.nix
     ./theme.nix
     ./xdg.nix
-    ./xwayland.nix
   ];
 
   # Enable Home Manager

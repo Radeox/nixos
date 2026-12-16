@@ -113,7 +113,6 @@
       shell = {
         corner_radius_scale = 1.2;
         font_family = "Liberation Sans";
-        niri_overview_type_to_launch_enabled = true;
         polkit_agent = true;
 
         greeter_sync = {
