@@ -12,11 +12,13 @@
     extraPortals = [
       pkgs.xdg-desktop-portal-wlr
       pkgs.xdg-desktop-portal-gtk
+      pkgs.luciole
     ];
 
     config = {
       common = {
         default = [ "gtk" ];
+        "org.freedesktop.impl.portal.FileChooser" = [ "luciole" ];
       };
 
       gamescope = {
@@ -28,6 +30,7 @@
           "wlr"
           "gtk"
         ];
+        "org.freedesktop.impl.portal.FileChooser" = lib.mkForce [ "luciole" ];
       };
     };
   };

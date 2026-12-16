@@ -35,9 +35,8 @@
     killall
     localsend
     loupe
+    luciole
     mariadb.client
-    nautilus
-    nautilus-python
     nil
     nmap
     nodejs_24

@@ -67,7 +67,7 @@
         "Mod+M".action.spawn = "thunderbird";
         "Mod+J".action.spawn = "Telegram";
         "Mod+N".action.spawn = "spotify";
-        "Mod+Y".action.spawn = "nautilus";
+        "Mod+Y".action.spawn = "luciole";
         "Mod+B".action.spawn = "zen-beta";
         "Mod+G".action.spawn = "herdr-app";
 

@@ -13,9 +13,9 @@
         "x-scheme-handler/about" = [ "zen-beta.desktop" ];
         "x-scheme-handler/unknown" = [ "zen-beta.desktop" ];
 
-        # File Manager (Nautilus)
-        "inode/directory" = [ "org.gnome.Nautilus.desktop" ];
-        "x-scheme-handler/file" = [ "org.gnome.Nautilus.desktop" ];
+        # File Manager (Luciole)
+        "inode/directory" = [ "dev.noctalia.luciole.desktop" ];
+        "x-scheme-handler/file" = [ "dev.noctalia.luciole.desktop" ];
 
         # PDF
         "application/pdf" = [ "zen-beta.desktop" ];
@@ -81,17 +81,31 @@
       # This part "adds" the capability to the desktop entry
       associations.added = {
         "x-scheme-handler/calculator" = [ "org.gnome.Calculator.desktop" ];
-        "inode/directory" = [ "org.gnome.Nautilus.desktop" ];
+        "inode/directory" = [ "dev.noctalia.luciole.desktop" ];
         "video/mp4" = [ "vlc.desktop" ];
         "text/markdown" = [ "zen-beta.desktop" ];
+      };
+    };
+
+    # Default terminal (for xdg-terminal-exec / Luciole "Open in terminal")
+    terminal-exec = {
+      enable = true;
+      settings = {
+        default = [ "com.mitchellh.ghostty.desktop" ];
       };
     };
 
     # Setup portals
     portal = {
       enable = true;
-      extraPortals = [ pkgs.xdg-desktop-portal-gtk ];
-      config.common.default = "*";
+      extraPortals = [
+        pkgs.xdg-desktop-portal-gtk
+        pkgs.luciole
+      ];
+      config.common = {
+        default = "*";
+        "org.freedesktop.impl.portal.FileChooser" = [ "luciole" ];
+      };
     };
   };
 }
