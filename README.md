@@ -39,7 +39,6 @@ The configuration targets two x86_64 hosts configured in [`flake.nix`](file:///e
 │   ├── gaming.nix        # Steam session wrapper, sxhkd audio bindings, Gamemode
 │   ├── virt.nix          # Docker, OCI containers, QuickEMU, SPICE USB redirection
 │   ├── packages.nix      # Core system-wide packages and utilities
-│   ├── flatpak.nix       # Declarative Flatpak package management via nix-flatpak
 │   ├── extra.nix         # Miscellaneous programs (Fish, nix-ld, Monique)
 │   └── netbird.nix       # NetBird mesh VPN client and restricted OpenSSH service
 ├── environment/          # System shell environment & helpers

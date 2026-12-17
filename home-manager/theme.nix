@@ -12,9 +12,6 @@
     # Enable GTK support
     targets.gtk.enable = true;
 
-    # Enable Flatpak support for GTK applications
-    targets.gtk.flatpakSupport.enable = false;
-
     fonts = {
       serif = {
         package = pkgs.noto-fonts;

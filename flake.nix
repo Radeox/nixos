@@ -6,10 +6,10 @@
     nixpkgs.url = "github:nixos/nixpkgs/nixos-unstable";
 
     # NixOS hardware configurations
-    nixos-hardware.url = "github:NixOS/nixos-hardware/master";
-
-    # Flatpak manager
-    nix-flatpak.url = "github:gmodena/nix-flatpak/latest";
+    nixos-hardware = {
+      url = "github:NixOS/nixos-hardware/master";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
 
     # Manage dotfiles
     home-manager = {
@@ -18,10 +18,7 @@
     };
 
     # Secure boot
-    lanzaboote = {
-      url = "github:nix-community/lanzaboote/v1.2.0";
-      inputs.nixpkgs.follows = "nixpkgs";
-    };
+    lanzaboote.url = "github:nix-community/lanzaboote/v1.2.0";
 
     # Stylix
     stylix = {
@@ -30,9 +27,7 @@
     };
 
     # Umbriel
-    umbriel = {
-      url = "github:noctalia-dev/umbriel";
-    };
+    umbriel.url = "github:noctalia-dev/umbriel";
 
     # Zen Browser
     zen-browser = {
@@ -69,18 +64,16 @@
   };
 
   outputs =
-    inputs@{
-      nixpkgs,
-      chaotic,
-      home-manager,
-      lanzaboote,
-      monique,
-      umbriel,
-      nix-flatpak,
-      nixos-hardware,
-      stylix,
-      zen-browser,
-      ...
+    inputs@{ nixpkgs
+    , chaotic
+    , home-manager
+    , lanzaboote
+    , monique
+    , umbriel
+    , nixos-hardware
+    , stylix
+    , zen-browser
+    , ...
     }:
     {
       nixosConfigurations = {
@@ -95,9 +88,6 @@
 
             # NixOS hardware config for Lenovo Legion 5
             nixos-hardware.nixosModules.lenovo-legion-16iah7h
-
-            # Flatpak module
-            nix-flatpak.nixosModules.nix-flatpak
 
             # Stylix - Theme manager
             stylix.nixosModules.stylix
@@ -147,9 +137,6 @@
           modules = [
             # Lanzaboote - Secure boot
             lanzaboote.nixosModules.lanzaboote
-
-            # Flatpak module
-            nix-flatpak.nixosModules.nix-flatpak
 
             # Stylix - Theme manager
             stylix.nixosModules.stylix
