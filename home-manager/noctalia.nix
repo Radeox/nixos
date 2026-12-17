@@ -24,8 +24,8 @@
           font_family = "JetBrainsMono Nerd Font";
           font_weight = 700;
           margin_edge = 5;
-          margin_ends = 15;
-          radius = 32;
+          margin_ends = 8;
+          radius = 12;
           shadow = false;
           start = [
             "control-center"
@@ -85,6 +85,11 @@
         address = "Fabriano, Italia";
       };
 
+      lockscreen = {
+        dnd = true;
+        grace_period_seconds = 5;
+      };
+
       nightlight = {
         enabled = true;
         temperature_night = 4800;
@@ -114,6 +119,8 @@
         corner_radius_scale = 1.2;
         font_family = "Liberation Sans";
         polkit_agent = true;
+        umbriel_overview_type_to_launch_enabled = true;
+        umbriel_overview_close_on_launch_enabled = true;
 
         greeter_sync = {
           auto_sync = true;
@@ -121,7 +128,11 @@
 
         screen_corners = {
           enabled = true;
-          size = 16;
+          size = 8;
+        };
+
+        window_switcher = {
+          style = "compact";
         };
 
         animation = {
@@ -164,6 +175,18 @@
 
       theme = {
         builtin = "Gruvbox";
+
+        templates = {
+          enable_builtin_templates = true;
+          builtin_ids = [
+            "gtk3"
+            "gtk4"
+            "ghostty"
+            "luciole"
+            "qt"
+            "umbriel"
+          ];
+        };
       };
 
       widget = {

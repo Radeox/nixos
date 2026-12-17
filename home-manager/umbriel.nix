@@ -99,7 +99,7 @@ in
 
       layout = {
         mode = "scrolling";
-        gap = 14;
+        gap = 8;
         extent_presets = [
           0.333
           0.5
