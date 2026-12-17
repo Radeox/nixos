@@ -66,6 +66,7 @@ in
 
       general = {
         autostart = [ "noctalia" ];
+        show_cheatsheet = false;
       };
 
       input = {
