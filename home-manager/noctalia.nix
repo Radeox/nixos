@@ -179,8 +179,6 @@
         templates = {
           enable_builtin_templates = true;
           builtin_ids = [
-            "gtk3"
-            "gtk4"
             "ghostty"
             "luciole"
             "qt"
