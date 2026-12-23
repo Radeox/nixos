@@ -185,13 +185,13 @@ in
           repeat = false;
         };
 
-        # Overview (spread on Mod+D, workspace overview on Mod+Shift+D)
+        # Overview (overview on Mod+D, spread on Mod+Shift+D)
         "Mod+D" = {
-          action = "overview-toggle spread";
+          action = "overview-toggle";
           repeat = false;
         };
         "Mod+Shift+D" = {
-          action = "overview-toggle";
+          action = "overview-toggle spread";
           repeat = false;
         };
 
