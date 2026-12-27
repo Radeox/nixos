@@ -9,7 +9,6 @@
 
     # Enable Samba shares and other stuff
     gvfs.enable = true;
-    tumbler.enable = true;
 
     dbus = {
       enable = true;
@@ -50,7 +49,4 @@
 
   # Enable polkit
   security.polkit.enable = true;
-
-  # Helps with file secrets/previews
-  programs.gnome-terminal.enable = true;
 }

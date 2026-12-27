@@ -34,11 +34,6 @@
         "video/quicktime" = [ "vlc.desktop" ];
         "video/x-msvideo" = [ "vlc.desktop" ];
 
-        # Archives
-        "application/zip" = [ "org.gnome.FileRoller.desktop" ];
-        "application/x-tar" = [ "org.gnome.FileRoller.desktop" ];
-        "application/x-7z-compressed" = [ "org.gnome.FileRoller.desktop" ];
-
         # Text files
         "text/plain" = [ "org.gnome.TextEditor.desktop" ];
         "text/markdown" = [ "zen-beta.desktop" ];

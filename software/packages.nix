@@ -4,42 +4,34 @@
     android-tools
     ansible
     awscli2
-    bleachbit
     cargo
     cmake
-    deluge
     dig
     duf
     dust
     ente-auth
     fd
     ffmpeg
-    file-roller
     fzf
     gcc
     gimp
     git
     git-extras
     gnome-calculator
-    gnome-disk-utility
     gnome-text-editor
     gnumake
     gparted
     grc
-    home-manager
     htop
     imagemagick
-    isort
     kicad
     killall
     localsend
     loupe
     luciole
     mariadb.client
-    nil
     nmap
     nodejs_24
-    nwg-look
     obsidian
     onlyoffice-desktopeditors
     opentofu
@@ -47,22 +39,17 @@
     pciutils
     php85
     popsicle
-    python314
     rar
-    remmina
     ripgrep
     rpi-imager
     rpiboot
     ruff
     scrcpy
-    seahorse
     simple-scan
     spotify
     sshfs
     telegram-desktop
     thunderbird
-    tree-sitter
-    udiskie
     ungoogled-chromium
     unzip
     uv
