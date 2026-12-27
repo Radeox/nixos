@@ -24,6 +24,8 @@
     grc
     htop
     imagemagick
+    inkscape
+    kdePackages.kdenlive
     kicad
     killall
     localsend
@@ -36,7 +38,9 @@
     onlyoffice-desktopeditors
     opentofu
     openvpn
+    papers
     pciutils
+    pdfarranger
     php85
     popsicle
     rar

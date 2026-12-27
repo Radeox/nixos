@@ -350,26 +350,6 @@
         "type": "github"
       }
     },
-    "nix-craftapps": {
-      "inputs": {
-        "nixpkgs": [
-          "nixpkgs"
-        ]
-      },
-      "locked": {
-        "lastModified": 1797658293,
-        "narHash": "sha256-dpbi3C6pWSRPCWvVeamy78Dtz19zuSl5xunD86b1nNA=",
-        "owner": "olafkfreund",
-        "repo": "nix-craftapps",
-        "rev": "0b7c024d2c1dff0d1a2367819d549dd467be0970",
-        "type": "github"
-      },
-      "original": {
-        "owner": "olafkfreund",
-        "repo": "nix-craftapps",
-        "type": "github"
-      }
-    },
     "nixos-hardware": {
       "inputs": {
         "nixpkgs": [
@@ -535,7 +515,6 @@
         "home-manager": "home-manager_2",
         "lanzaboote": "lanzaboote",
         "monique": "monique",
-        "nix-craftapps": "nix-craftapps",
         "nixos-hardware": "nixos-hardware",
         "nixpkgs": "nixpkgs_3",
         "pixel-access": "pixel-access",

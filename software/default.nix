@@ -1,7 +1,6 @@
 { ... }:
 {
   imports = [
-    ./craftapps.nix
     ./extra.nix
     ./gaming.nix
     ./login.nix
